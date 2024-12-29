@@ -1720,7 +1720,7 @@ namespace ColinBaker.Pesto.Services
                 columnElement.AppendChild(element);
 
                 element = parentElement.OwnerDocument.CreateElement("Width");
-                element.InnerText = column.ExtendedProperties["Width"].ToString();
+                element.InnerText = Math.Round((float)column.ExtendedProperties["Width"], 2).ToString(System.Globalization.CultureInfo.InvariantCulture);
                 columnElement.AppendChild(element);
 
                 element = parentElement.OwnerDocument.CreateElement("Align");

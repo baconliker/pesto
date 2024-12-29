@@ -206,7 +206,7 @@ namespace ColinBaker.Pesto.UI
 
             DateTime launchOpen = Utils.BuildDateTime(launchOpenDatePicker, launchOpenTimePicker);
 
-			if (launchOpen < this.Competition.Start || launchOpen > this.Competition.Finish)
+			if (launchOpen.Date < this.Competition.Start || launchOpen.Date > this.Competition.Finish)
 			{
 				MessageBox.Show("Launch open falls outside the competition dates.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
 				return false;

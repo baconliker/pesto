@@ -47,13 +47,6 @@ namespace ColinBaker.Pesto.Models.Results
                 throw new ResultsGenerationException("Scoring mappings not defined.");
             }
 
-			Services.SettingsStore store = new Services.SettingsStore();
-
-			if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-			{
-				throw new ResultsGenerationException("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.");
-			}
-
 			try
             {
                 GenerateClass();

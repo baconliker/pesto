@@ -36,10 +36,6 @@
 			this.apacheFopFileDialog = new System.Windows.Forms.OpenFileDialog();
 			this.googleMapsApiKeyLabel = new System.Windows.Forms.Label();
 			this.googleMapsApiKeyTextBox = new System.Windows.Forms.TextBox();
-			this.bytescoutSpreadsheetRegistrationNameLabel = new System.Windows.Forms.Label();
-			this.bytescoutSpreadsheetRegistrationNameTextBox = new System.Windows.Forms.TextBox();
-			this.bytescoutSpreadsheetRegistrationKeyTextBox = new System.Windows.Forms.TextBox();
-			this.bytescoutSpreadsheetRegistrationKeyLabel = new System.Windows.Forms.Label();
 			this.SuspendLayout();
 			// 
 			// apacheFopFilePathLabel
@@ -78,7 +74,7 @@
 			// 
 			this.cancelButton.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
 			this.cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-			this.cancelButton.Location = new System.Drawing.Point(382, 244);
+			this.cancelButton.Location = new System.Drawing.Point(382, 128);
 			this.cancelButton.Name = "cancelButton";
 			this.cancelButton.Size = new System.Drawing.Size(95, 24);
 			this.cancelButton.TabIndex = 12;
@@ -89,7 +85,7 @@
 			// 
 			this.okButton.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
 			this.okButton.DialogResult = System.Windows.Forms.DialogResult.OK;
-			this.okButton.Location = new System.Drawing.Point(281, 244);
+			this.okButton.Location = new System.Drawing.Point(281, 128);
 			this.okButton.Name = "okButton";
 			this.okButton.Size = new System.Drawing.Size(95, 24);
 			this.okButton.TabIndex = 11;
@@ -118,47 +114,11 @@
 			this.googleMapsApiKeyTextBox.Size = new System.Drawing.Size(465, 20);
 			this.googleMapsApiKeyTextBox.TabIndex = 14;
 			// 
-			// bytescoutSpreadsheetRegistrationNameLabel
-			// 
-			this.bytescoutSpreadsheetRegistrationNameLabel.AutoSize = true;
-			this.bytescoutSpreadsheetRegistrationNameLabel.Location = new System.Drawing.Point(12, 117);
-			this.bytescoutSpreadsheetRegistrationNameLabel.Name = "bytescoutSpreadsheetRegistrationNameLabel";
-			this.bytescoutSpreadsheetRegistrationNameLabel.Size = new System.Drawing.Size(203, 13);
-			this.bytescoutSpreadsheetRegistrationNameLabel.TabIndex = 15;
-			this.bytescoutSpreadsheetRegistrationNameLabel.Text = "Bytescout Spreadsheet registration name:";
-			// 
-			// bytescoutSpreadsheetRegistrationNameTextBox
-			// 
-			this.bytescoutSpreadsheetRegistrationNameTextBox.Location = new System.Drawing.Point(12, 133);
-			this.bytescoutSpreadsheetRegistrationNameTextBox.Name = "bytescoutSpreadsheetRegistrationNameTextBox";
-			this.bytescoutSpreadsheetRegistrationNameTextBox.Size = new System.Drawing.Size(465, 20);
-			this.bytescoutSpreadsheetRegistrationNameTextBox.TabIndex = 16;
-			// 
-			// bytescoutSpreadsheetRegistrationKeyTextBox
-			// 
-			this.bytescoutSpreadsheetRegistrationKeyTextBox.Location = new System.Drawing.Point(12, 179);
-			this.bytescoutSpreadsheetRegistrationKeyTextBox.Name = "bytescoutSpreadsheetRegistrationKeyTextBox";
-			this.bytescoutSpreadsheetRegistrationKeyTextBox.Size = new System.Drawing.Size(465, 20);
-			this.bytescoutSpreadsheetRegistrationKeyTextBox.TabIndex = 18;
-			// 
-			// bytescoutSpreadsheetRegistrationKeyLabel
-			// 
-			this.bytescoutSpreadsheetRegistrationKeyLabel.AutoSize = true;
-			this.bytescoutSpreadsheetRegistrationKeyLabel.Location = new System.Drawing.Point(12, 163);
-			this.bytescoutSpreadsheetRegistrationKeyLabel.Name = "bytescoutSpreadsheetRegistrationKeyLabel";
-			this.bytescoutSpreadsheetRegistrationKeyLabel.Size = new System.Drawing.Size(194, 13);
-			this.bytescoutSpreadsheetRegistrationKeyLabel.TabIndex = 17;
-			this.bytescoutSpreadsheetRegistrationKeyLabel.Text = "Bytescout Spreadsheet registration key:";
-			// 
 			// OptionsForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(489, 280);
-			this.Controls.Add(this.bytescoutSpreadsheetRegistrationKeyTextBox);
-			this.Controls.Add(this.bytescoutSpreadsheetRegistrationKeyLabel);
-			this.Controls.Add(this.bytescoutSpreadsheetRegistrationNameTextBox);
-			this.Controls.Add(this.bytescoutSpreadsheetRegistrationNameLabel);
+			this.ClientSize = new System.Drawing.Size(489, 164);
 			this.Controls.Add(this.googleMapsApiKeyTextBox);
 			this.Controls.Add(this.googleMapsApiKeyLabel);
 			this.Controls.Add(this.cancelButton);
@@ -189,9 +149,5 @@
         private System.Windows.Forms.OpenFileDialog apacheFopFileDialog;
 		private System.Windows.Forms.Label googleMapsApiKeyLabel;
 		private System.Windows.Forms.TextBox googleMapsApiKeyTextBox;
-		private System.Windows.Forms.Label bytescoutSpreadsheetRegistrationNameLabel;
-		private System.Windows.Forms.TextBox bytescoutSpreadsheetRegistrationNameTextBox;
-		private System.Windows.Forms.TextBox bytescoutSpreadsheetRegistrationKeyTextBox;
-		private System.Windows.Forms.Label bytescoutSpreadsheetRegistrationKeyLabel;
 	}
 }

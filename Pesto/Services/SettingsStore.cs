@@ -104,54 +104,5 @@ namespace ColinBaker.Pesto.Services
             }
         }
 
-        public string BytescoutSpreadsheetRegistrationName
-        {
-            get
-            {
-                using (Microsoft.Win32.RegistryKey key = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(m_rootRegistryPath, false))
-                {
-                    if (key == null)
-                    {
-                        return string.Empty;
-                    }
-                    else
-                    {
-                        return key.GetValue("Bytescout Spreadsheet Registration Name", string.Empty) as string;
-                    }
-                }
-            }
-            set
-            {
-                using (Microsoft.Win32.RegistryKey key = Microsoft.Win32.Registry.CurrentUser.CreateSubKey(m_rootRegistryPath))
-                {
-                    key.SetValue("Bytescout Spreadsheet Registration Name", value);
-                }
-            }
-        }
-
-        public string BytescoutSpreadsheetRegistrationKey
-        {
-            get
-            {
-                using (Microsoft.Win32.RegistryKey key = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(m_rootRegistryPath, false))
-                {
-                    if (key == null)
-                    {
-                        return string.Empty;
-                    }
-                    else
-                    {
-                        return key.GetValue("Bytescout Spreadsheet Registration Key", string.Empty) as string;
-                    }
-                }
-            }
-            set
-            {
-                using (Microsoft.Win32.RegistryKey key = Microsoft.Win32.Registry.CurrentUser.CreateSubKey(m_rootRegistryPath))
-                {
-                    key.SetValue("Bytescout Spreadsheet Registration Key", value);
-                }
-            }
-        }
     }
 }

@@ -233,20 +233,20 @@
 			this.thirdPartyComponentsLabel6.Location = new System.Drawing.Point(10, 224);
 			this.thirdPartyComponentsLabel6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.thirdPartyComponentsLabel6.Name = "thirdPartyComponentsLabel6";
-			this.thirdPartyComponentsLabel6.Size = new System.Drawing.Size(150, 13);
+			this.thirdPartyComponentsLabel6.Size = new System.Drawing.Size(43, 13);
 			this.thirdPartyComponentsLabel6.TabIndex = 32;
-			this.thirdPartyComponentsLabel6.Text = "ByteScout Spreadsheet SDK -";
+			this.thirdPartyComponentsLabel6.Text = "NPOI -";
 			// 
 			// thirdPartyComponentsLinkLabel6
 			// 
 			this.thirdPartyComponentsLinkLabel6.AutoSize = true;
-			this.thirdPartyComponentsLinkLabel6.Location = new System.Drawing.Point(161, 224);
+			this.thirdPartyComponentsLinkLabel6.Location = new System.Drawing.Point(58, 224);
 			this.thirdPartyComponentsLinkLabel6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.thirdPartyComponentsLinkLabel6.Name = "thirdPartyComponentsLinkLabel6";
-			this.thirdPartyComponentsLinkLabel6.Size = new System.Drawing.Size(117, 13);
+			this.thirdPartyComponentsLinkLabel6.Size = new System.Drawing.Size(189, 13);
 			this.thirdPartyComponentsLinkLabel6.TabIndex = 33;
 			this.thirdPartyComponentsLinkLabel6.TabStop = true;
-			this.thirdPartyComponentsLinkLabel6.Text = "https://bytescout.com/";
+			this.thirdPartyComponentsLinkLabel6.Text = "https://github.com/nissl-lab/npoi";
 			// 
 			// AboutForm
 			// 

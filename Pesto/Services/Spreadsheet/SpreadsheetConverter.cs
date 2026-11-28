@@ -52,7 +52,7 @@ namespace ColinBaker.Pesto.Services.Spreadsheet
                                             writer.Write(",");
                                         }
 
-                                        writer.Write(EscapeCsvValue(formatter.FormatCellValue(row.GetCell(columnIndex), evaluator)));
+                                        writer.Write(EscapeCsvValue(FormatCell(row.GetCell(columnIndex), formatter, evaluator)));
                                     }
                                 }
                             }
@@ -66,6 +66,19 @@ namespace ColinBaker.Pesto.Services.Spreadsheet
             }
 
             return worksheetFound;
+        }
+
+        /// <summary>Formats a cell as displayed in Excel, including UK built-in time formatting.</summary>
+        private static string FormatCell(ICell cell, DataFormatter formatter, IFormulaEvaluator evaluator)
+        {
+            string value = formatter.FormatCellValue(cell, evaluator);
+            if (CultureInfo.CurrentCulture.Name == "en-GB" && cell != null && cell.CellStyle.DataFormat == 21
+                && value.Length == 7 && value[1] == ':' && value[4] == ':')
+            {
+                return "0" + value;
+            }
+
+            return value;
         }
 
         private static int GetMaxUsedColumnIndex(ISheet sheet)

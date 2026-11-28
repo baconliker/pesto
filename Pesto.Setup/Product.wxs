@@ -3,9 +3,11 @@
   <?if $(var.Platform) = x64 ?>
     <?define Win64 = "yes" ?>
     <?define PlatformProgramFilesFolder = "ProgramFiles64Folder" ?>
+    <?define SkiaSharpRuntime = "win-x64" ?>
   <?else ?>
     <?define Win64 = "no" ?>
     <?define PlatformProgramFilesFolder = "ProgramFilesFolder" ?>
+    <?define SkiaSharpRuntime = "win-x86" ?>
   <?endif ?>
   
   <Product Id="*" Name="Pesto" Language="1033" Version="2.8.1" Manufacturer="Colin Baker" UpgradeCode="D4E11963-902A-4D7A-A9CF-2D88F5E603F8">
@@ -32,12 +34,6 @@
     <!-- Use properties to persist registry values during uninstall/install -->
     <Property Id="GOOGLEMAPSAPIKEY" Secure="yes">
       <RegistrySearch Id="GoogleMapsApiKeySearch" Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Google Maps API Key" Type="raw"/>
-    </Property>
-    <Property Id="BYTESCOUTSPREADSHEETREGISTRATIONNAME" Secure="yes">
-      <RegistrySearch Id="BytescoutSpreadsheetRegistrationNameSearch" Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Bytescout Spreadsheet Registration Name" Type="raw"/>
-    </Property>
-    <Property Id="BYTESCOUTSPREADSHEETREGISTRATIONKEY" Secure="yes">
-      <RegistrySearch Id="BytescoutSpreadsheetRegistrationKeySearch" Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Bytescout Spreadsheet Registration Key" Type="raw"/>
     </Property>
   </Product>
 
@@ -91,10 +87,16 @@
         <File Source="$(var.Pesto.TargetDir)x64\pdfium.dll"/>
       </Component>
       <Component Win64="$(var.Win64)">
-        <File Source="$(var.Pesto.TargetDir)Bytescout.Spreadsheet.dll"/>
+        <File Source="$(var.Pesto.TargetDir)Apache.Fop.dll"/>
       </Component>
       <Component Win64="$(var.Win64)">
-        <File Source="$(var.Pesto.TargetDir)Apache.Fop.dll"/>
+        <File Source="$(var.Pesto.TargetDir)BouncyCastle.Cryptography.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)Enums.NET.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)ExtendedNumerics.BigDecimal.dll"/>
       </Component>
       <Component Win64="$(var.Win64)">
         <File Source="$(var.Pesto.TargetDir)IKVM.AWT.WinForms.dll"/>
@@ -130,6 +132,12 @@
         <File Source="$(var.Pesto.TargetDir)ICSharpCode.SharpZipLib.dll"/>
       </Component>
       <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)MathNet.Numerics.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)Microsoft.IO.RecyclableMemoryStream.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
         <File Source="$(var.Pesto.TargetDir)Microsoft.Web.WebView2.Core.dll"/>
       </Component>
       <Component Win64="$(var.Win64)">
@@ -140,6 +148,51 @@
       </Component>
       <Component Win64="$(var.Win64)">
         <File Source="$(var.Pesto.TargetDir)Newtonsoft.Json.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)NPOI.Core.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)NPOI.OOXML.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)NPOI.OpenXml4Net.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)NPOI.OpenXmlFormats.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)SkiaSharp.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)runtimes\$(var.SkiaSharpRuntime)\native\libSkiaSharp.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Buffers.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Memory.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Numerics.Vectors.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Runtime.CompilerServices.Unsafe.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Security.Cryptography.Xml.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Text.Encoding.CodePages.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.Threading.Tasks.Extensions.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)System.ValueTuple.dll"/>
+      </Component>
+      <Component Win64="$(var.Win64)">
+        <File Source="$(var.Pesto.TargetDir)ZString.dll"/>
       </Component>
     </ComponentGroup>
 
@@ -218,12 +271,6 @@
     <ComponentGroup Id="RegistryComponents" Directory="INSTALLFOLDER">
       <Component>
         <RegistryValue Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Google Maps API Key" Value="[GOOGLEMAPSAPIKEY]" Type="string" KeyPath="yes"/>
-      </Component>
-      <Component>
-        <RegistryValue Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Bytescout Spreadsheet Registration Name" Value="[BYTESCOUTSPREADSHEETREGISTRATIONNAME]" Type="string" KeyPath="yes"/>
-      </Component>
-      <Component>
-        <RegistryValue Root="HKCU" Key="SOFTWARE\[Manufacturer]\[ProductName]" Name="Bytescout Spreadsheet Registration Key" Value="[BYTESCOUTSPREADSHEETREGISTRATIONKEY]" Type="string" KeyPath="yes"/>
       </Component>
     </ComponentGroup>
   </Fragment>

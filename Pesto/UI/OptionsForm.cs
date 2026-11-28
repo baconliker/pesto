@@ -19,8 +19,6 @@ namespace ColinBaker.Pesto.UI
 
             apacheFopFilePathTextBox.Text = store.FopPath;
             googleMapsApiKeyTextBox.Text = store.GoogleMapsApiKey;
-            bytescoutSpreadsheetRegistrationNameTextBox.Text = store.BytescoutSpreadsheetRegistrationName;
-            bytescoutSpreadsheetRegistrationKeyTextBox.Text = store.BytescoutSpreadsheetRegistrationKey;
         }
 
         private bool ValidateOptions()
@@ -53,8 +51,6 @@ namespace ColinBaker.Pesto.UI
 
                 //store.FopPath = apacheFopFilePathTextBox.Text;
                 store.GoogleMapsApiKey = googleMapsApiKeyTextBox.Text.Trim();
-                store.BytescoutSpreadsheetRegistrationName = bytescoutSpreadsheetRegistrationNameTextBox.Text.Trim();
-                store.BytescoutSpreadsheetRegistrationKey = bytescoutSpreadsheetRegistrationKeyTextBox.Text.Trim();
             }
             else
             {

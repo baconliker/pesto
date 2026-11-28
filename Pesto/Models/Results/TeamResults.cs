@@ -20,13 +20,6 @@ namespace ColinBaker.Pesto.Models.Results
 
 		public override void Generate(ResultsGenerationOptions options)
 		{
-            Services.SettingsStore store = new Services.SettingsStore();
-
-            if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-            {
-                throw new ResultsGenerationException("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.");
-            }
-
             TeamResultsGenerationOptions specificOptions = options as TeamResultsGenerationOptions;
 
 			// Compile a list of the tasks we want to generate

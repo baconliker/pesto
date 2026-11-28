@@ -737,14 +737,6 @@ namespace ColinBaker.Pesto.UI
 
 		private void pilotMappingsRibbonButton_Click(object sender, EventArgs e)
 		{
-            Services.SettingsStore store = new Services.SettingsStore();
-
-            if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-            {
-                MessageBox.Show("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                return;
-            }
-
             this.Cursor = Cursors.WaitCursor;
 
 			using (ColumnMappingForm form = new ColumnMappingForm(m_competition.PilotsSpreadsheet, m_competition))
@@ -828,14 +820,6 @@ namespace ColinBaker.Pesto.UI
 
 		private void taskMappingsRibbonButton_Click(object sender, EventArgs e)
 		{
-            Services.SettingsStore store = new Services.SettingsStore();
-
-            if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-            {
-                MessageBox.Show("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                return;
-            }
-
             Models.Task task = (tasksTaskListBox.SelectedItem as TaskListItem).Task;
 
 			this.Cursor = Cursors.WaitCursor;
@@ -865,14 +849,6 @@ namespace ColinBaker.Pesto.UI
 
 		private void trackAnalysisRibbonButton_Click(object sender, EventArgs e)
 		{
-            Services.SettingsStore store = new Services.SettingsStore();
-
-            if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-            {
-                MessageBox.Show("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                return;
-            }
-
             Models.Task task = (tasksTaskListBox.SelectedItem as TaskListItem).Task;
 
             this.Cursor = Cursors.WaitCursor;
@@ -1293,12 +1269,6 @@ namespace ColinBaker.Pesto.UI
             if (string.IsNullOrEmpty(store.GoogleMapsApiKey))
             {
                 MessageBox.Show("Google API key not set. Please set these details in the Options screen.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                return;
-            }
-
-            if (string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationName) || string.IsNullOrEmpty(store.BytescoutSpreadsheetRegistrationKey))
-            {
-                MessageBox.Show("Bytescout Spreadsheet registration details not set. Please set these details in the Options screen.", this.Text, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 return;
             }
 
